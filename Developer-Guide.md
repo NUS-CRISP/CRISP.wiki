@@ -1,9 +1,8 @@
-Welcome to the CRISP wiki!
-# CRISP Developer Guide
+## Getting Started
 
 Welcome to the CRISP (Classroom Repository Interaction and Status Platform) developer guide. We appreciate your interest in contributing to our project! This guide will help you get started with setting up the project, making changes, and submitting those changes for review.
 
-## Getting Started
+## Requirements
 
 Before you begin, make sure you have the following installed:
 
