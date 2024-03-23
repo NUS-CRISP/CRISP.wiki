@@ -27,7 +27,7 @@
     npm run dev
     ```
 
-## Commits
+## Commit Guideline
 
 Write clear and detailed commit messages. A commit message consists of a header, a body, and a footer. The header has a special format that includes a type, a scope, and a subject:
 
@@ -51,7 +51,7 @@ management.
 Resolves #123
 ```
 
-## Pull Requests (PRs)
+## Pull Request (PR) Guideline
 
 Once you're ready to share your contributions, follow these steps to submit a Pull Request using the forking workflow:
 
