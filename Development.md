@@ -1,4 +1,4 @@
-## Development Setup
+## Setup
 
 1. **Fork the Repository**: Start by forking the CRISP repository to your own GitHub account.
 
