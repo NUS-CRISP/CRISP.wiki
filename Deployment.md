@@ -1,6 +1,4 @@
-## Requirements
-
-## Setup
+## Setup (Non Docker)
 
 1. **Clone the Repository**: Clone the Repository to your local machine:
     ```bash
@@ -16,14 +14,16 @@
     npm install
     ```
 
-4. **Environment Setup**: Set up your .env.development files. Check home for more details.
+4. **Environment Setup**: Set up your .env.production files. Check home for more details.
 
 5. **Run the Development Servers**: For the frontend and backend, run the development servers:
     ```bash
     // For multi-git-dashboard
-    npm run dev
+    npm start
 
     // For backend
-    npm run dev
+    npm start
     ```
+## Setup (Docker)
 
+1. -
