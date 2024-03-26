@@ -31,13 +31,15 @@ The CRISP repo is structured as follows:
 Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/blob/main/multi-git-dashboard/.env.example) and the [frontend](https://github.com/NUS-CRISP/CRISP/blob/main/backend/.env.example).
 
 ### Frontend:
-- GITHUB_APP_ID=
-- GITHUB_APP_PRIVATE_KEY=
-- GITHUB_APP_INSTALLATION_ID=
-- MONGODB_URI=
-- PORT=
-- RUN_JOB_NOW=
-- NEXTAUTH_SECRET=
-- NEXTAUTH_TOKEN_HEADER=
-- GOOGLE_CLIENT_EMAIL=
-- GOOGLE_PRIVATE_KEY=
+
+- **GITHUB_APP_ID**: 
+- **GITHUB_APP_PRIVATE_KEY**: 
+- **GITHUB_APP_INSTALLATION_ID**: 
+- **MONGODB_URI**: 
+- **PORT**: 
+- **RUN_JOB_NOW**: 
+- **NEXTAUTH_SECRET**: 
+- **NEXTAUTH_TOKEN_HEADER**: 
+- **GOOGLE_CLIENT_EMAIL**: 
+- **GOOGLE_PRIVATE_KEY**: 
+
