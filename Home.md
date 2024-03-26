@@ -32,11 +32,11 @@ Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/bl
 
 ### Frontend:
 
--**GITHUB_APP_ID**: Steps [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)
--**GITHUB_APP_PRIVATE_KEY**: Same as **GITHUB_APP_ID**
--**MONGODB_URI**: URI of mongodb server
--**NEXTAUTH_SECRET**: Steps [here](https://next-auth.js.org/configuration/options)
--**NEXTAUTH_URL**: URL of frontend
+- **GITHUB_APP_ID**: Steps [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)
+- **GITHUB_APP_PRIVATE_KEY**: Same as **GITHUB_APP_ID**
+- **MONGODB_URI**: URI of mongodb server
+- **NEXTAUTH_SECRET**: Steps [here](https://next-auth.js.org/configuration/options)
+- **NEXTAUTH_URL**: URL of frontend
 
 ### Backend:
 
