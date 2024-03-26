@@ -32,14 +32,14 @@ Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/bl
 
 ### Frontend:
 
-- **GITHUB_APP_ID**: Steps [Here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)
+- **GITHUB_APP_ID**: Steps [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)
 - **GITHUB_APP_PRIVATE_KEY**: Same as **GITHUB_APP_ID**
 - **GITHUB_APP_INSTALLATION_ID**: Same as **GITHUB_APP_ID**
 - **MONGODB_URI**: URI of mongodb server
 - **PORT**: Port number
-- **RUN_JOB_NOW**: 
-- **NEXTAUTH_SECRET**: 
-- **NEXTAUTH_TOKEN_HEADER**: 
-- **GOOGLE_CLIENT_EMAIL**: 
-- **GOOGLE_PRIVATE_KEY**: 
+- **RUN_JOB_NOW**: Boolean value to run git hub job
+- **NEXTAUTH_SECRET**: Steps [here](https://next-auth.js.org/configuration/options)
+- **NEXTAUTH_TOKEN_HEADER**: String for token header
+- **GOOGLE_CLIENT_EMAIL**: Email of service account used to obtain Google Sheets Data
+- **GOOGLE_PRIVATE_KEY**: Steps [here](https://cloud.google.com/iam/docs/keys-create-delete)
 
