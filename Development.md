@@ -16,7 +16,7 @@
     npm install
     ```
 
-4. **Environment Setup**: Set up your .env.development files. Check home for more details.
+4. **Environment Setup**: Set up your .env.development files. Check [home](https://github.com/NUS-CRISP/CRISP/wiki)for more details.
 
 5. **Run the Development Servers**: For the frontend and backend, run the development servers:
     ```bash
