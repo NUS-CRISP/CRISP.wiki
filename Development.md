@@ -16,7 +16,7 @@
     npm install
     ```
 
-4. **Environment Setup**: Set up your local environment by creating .env files in the frontend and backend directories. Use the .env.example as a template.
+4. **Environment Setup**: Set up your .env.development files. Check home for more details.
 
 5. **Run the Development Servers**: For the frontend and backend, run the development servers:
     ```bash
