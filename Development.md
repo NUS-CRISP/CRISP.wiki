@@ -70,10 +70,19 @@ Once you're ready to share your contributions, follow these steps to submit a Pu
     git rebase upstream/main
     ```
 
-4. **Push Your Changes**: Push your branch and changes to your GitHub fork.
+4. **Run the code formatter**: Run the Prettier script in both the frontend and the backend
+
+    ```bash
+    cd multi-git-dashboard
+    npm run prettier-format
+    cd ../backend
+    npm run prettier-format
+    ```
+
+5. **Push Your Changes**: Push your branch and changes to your GitHub fork.
 
     ```bash
     git push origin feature/my-new-feature
     ```
 
-5. **Open a Pull Request (PR)**: Go to your fork on GitHub and create a new Pull Request against the `staging` branch of the upstream repository. Make sure to fill out the [PR template](https://github.com/NUS-CRISP/CRISP/blob/main/pull_request_template.md) with the necessary details.
+6. **Open a Pull Request (PR)**: Go to your fork on GitHub and create a new Pull Request against the `staging` branch of the upstream repository. Make sure to fill out the [PR template](https://github.com/NUS-CRISP/CRISP/blob/main/pull_request_template.md) with the necessary details.
