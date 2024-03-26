@@ -25,3 +25,7 @@ The CRISP repo is structured as follows:
 
 - **/multi-git-dashboard**: Contains the source code for the CRISP web application.
 - **/backend**: Contains the server-side code that provides APIs and interacts with databases.
+
+## Environment Setup
+
+Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/blob/main/multi-git-dashboard/.env.example) and the [frontend](https://github.com/NUS-CRISP/CRISP/blob/main/backend/.env.example).
