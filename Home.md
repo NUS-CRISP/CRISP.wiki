@@ -10,6 +10,7 @@ Before you begin, make sure you have the following installed:
 - **Node.js**: JavaScript runtime (use Node 18 LTS or later)
 - **npm** or **Yarn**: Package manager to install dependencies
 - **MongoDB**: Our chosen database
+- **Docker**: Container to build and deploy app quickly
 
 Familiarize yourself with the technologies we use:
 
@@ -18,6 +19,7 @@ Familiarize yourself with the technologies we use:
 - **TypeScript**
 - **MongoDB**
 - **Next.js (TypeScript)**
+- **Docker**
 
 ## Repo Structure
 
