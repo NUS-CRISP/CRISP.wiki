@@ -9,7 +9,7 @@
 
 3. Build and run application using docker.
     ```bash
-    docker-compose —build
+    docker-compose -build -d
     ```
 
 ## Setup (Non Docker)
