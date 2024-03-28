@@ -31,7 +31,9 @@
     git clone https://github.com/NUS-CRISP/CRISP.git
     ```
 
-2. Build and run application using docker.
+2. **Environment Setup**: Set up your .env.production files. Check [home](https://github.com/NUS-CRISP/CRISP/wiki) for more details.
+
+3. Build and run application using docker.
     ```bash
     docker-compose —build
     ```
