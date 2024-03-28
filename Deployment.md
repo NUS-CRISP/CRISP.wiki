@@ -26,4 +26,12 @@
     ```
 ## Setup (Docker)
 
-1. TBU
+1. **Clone the Repository**: Clone the Repository to your local machine:
+    ```bash
+    git clone https://github.com/NUS-CRISP/CRISP.git
+    ```
+
+2. Build and run application using docker.
+    ```bash
+    docker-compose —build
+    ```
