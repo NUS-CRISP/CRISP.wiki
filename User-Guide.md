@@ -43,3 +43,9 @@
 6. Click on the drop zone and upload the populated csv file. 
 
 7. Press the 'Upload X' button to add the participants in the course.
+
+8. To manage course participants, press the 'Edit Details' button.
+
+9. You can now remove course participants, or edit their details.
+
+## Team Management
