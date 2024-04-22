@@ -49,6 +49,6 @@ Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/bl
 - **PORT**: Port number
 - **RUN_JOB_NOW**: Boolean value to run git hub job
 - **NEXTAUTH_SECRET**: Steps [here](https://next-auth.js.org/configuration/options)
-- **NEXTAUTH_TOKEN_HEADER**: String for token header
+- **NEXTAUTH_TOKEN_HEADER**: String for token header, e.g. "next-auth.session-token" 
 - **GOOGLE_CLIENT_EMAIL**: Email of service account used to obtain Google Sheets Data
 - **GOOGLE_PRIVATE_KEY**: Steps [here](https://cloud.google.com/iam/docs/keys-create-delete)
