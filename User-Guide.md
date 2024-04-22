@@ -3,6 +3,7 @@
 ## Account Creation
 
 1. Press the sign in button on the top right hand side of the landing page, which will bring you to the sign in page
+
 ![image](https://github.com/NUS-CRISP/CRISP/assets/64353076/3fa9d97e-aa1d-4868-91b3-d774878d0d7e)
 
 2. Press the create account link.
@@ -13,5 +14,22 @@
 
 5. Log in to your account with your email and password.
 
+## Course Management
+
+1. Once signed in, click on the course you want to manage, or create a new course.
+
 ## Course Creation
+
+1. To create a new course, click on the Create Course button.
+
+2. Fill in the course details such as course code, title, semester, and description. For the course type, choose GitHub Organisation if you want github statistics, else choose normal.
+
+3. To create a GitHub Organisation course, install the github app on your GitHub Organisation
+
+4. Enter your GitHub Organisation name, and press the Check Installation button.
+
+5. If the organisation name is valid, a text field for the Repo Name filter will appear. Enter the string you that you want to filter the repos by.
+
+6. Press the Create Course button to confirm, and it will direct you to the course page if successful.
+
 
