@@ -49,3 +49,5 @@
 9. You can now remove course participants, or edit their details.
 
 ## Team Management
+
+## Assessment Management
