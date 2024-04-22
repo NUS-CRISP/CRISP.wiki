@@ -50,4 +50,42 @@
 
 ## Team Management
 
+1. Within your course dashboard, click on the "Teams" tab to manage course teams.
+
+2. Press the "Create TeamSet' button, and fill in the name of the team set.
+
+3. Press the "Assign Students' button to assign students into the team.
+
+4. This can be done individually, or in bulk through a CSV upload.
+
+5. Repeat steps 3 to 4 for assigning of TAs.
+
+6. Press the 'Edit Teams' button to edit teams.
+
 ## Assessment Management
+
+1. Within your course dashboard, click on the "Assessments" tab to manage course assessments.
+
+2. Click on the Assessment you want to manage, or create a new Assessment.
+
+3. In the Assessment creation form, fill up the assessment details.
+
+4. Choose a Team Set for the result and groups to be populated with the Team Set data.
+
+5. Form link is the url of the google form.
+
+6. Sheet ID is the ID of the google sheets, obtained from the google sheets url. An example is shown below:
+
+![image](https://github.com/NUS-CRISP/CRISP/assets/64353076/c7588bfc-142f-43d8-976a-a9d6276eb597)
+
+7. Sheet Tab is the name of the tab of the google sheet you want to use. An example is shown below:
+
+![image](https://github.com/NUS-CRISP/CRISP/assets/64353076/30c1fc60-3ccb-458f-aa86-16f0fc9422bc)
+
+8. Press the Create Assessment button to create a single assessment, or you can do so in bulk by downloading the CSV template.
+
+9. In the Assessment view, to populate the submission data, press the 'Update Sheets Data' button.
+
+10. Permission must be given to the service account in the google sheets to allow CRISP to fetch the data.
+
+11. Press the "Evaluate" tab on the top to view the embedded google form.
