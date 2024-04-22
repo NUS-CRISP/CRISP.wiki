@@ -1,5 +1,3 @@
-## CRISP User Guide
-
 ## Account Creation
 
 1. Press the sign in button on the top right hand side of the landing page, which will bring you to the sign in page.
@@ -20,9 +18,9 @@
 
 1. To create a new course, click on the Create Course button.
 
-2. Fill in the course details such as course code, title, semester, and description. For the course type, choose GitHub Organisation if you want github statistics, else choose normal.
+2. Fill in the course details such as course code, title, semester, and description. For the course type, choose GitHub Organisation if you want GitHub statistics, else choose normal.
 
-3. To create a GitHub Organisation course, install the github app on your GitHub Organisation
+3. To create a GitHub Organisation course, install the GitHub app on your GitHub Organisation
 
 4. Enter your GitHub Organisation name, and press the Check Installation button.
 
@@ -30,4 +28,18 @@
 
 6. Press the Create Course button to confirm, and it will direct you to the course page if successful.
 
+## People Management
 
+1. Within your course dashboard, click on the "People" tab to manage course participants.
+
+2. To add new participants, click on the 'Add Faculty', 'Add TA', or 'Add Student' button.
+
+3. In all of the forms, to add a participant individually, enter the details of the participant and press the 'Create X' button.
+
+4. To add participants in bulk, press the Download CSV template.
+
+5. Fill up the template with the participants details.
+
+6. Click on the drop zone and upload the populated csv file. 
+
+7. Press the 'Upload X' button to add the participants in the course.
