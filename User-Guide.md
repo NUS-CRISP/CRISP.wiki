@@ -88,4 +88,6 @@
 
 10. Permission must be given to the service account in the google sheets to allow CRISP to fetch the data.
 
+11. 'Team', 'Comments' must be column headers for team assessments, while 'Identifier', 'Name', 'Team', 'Comments' must be column headers for individual assessments.
+
 11. Press the "Evaluate" tab on the top to view the embedded google form.
