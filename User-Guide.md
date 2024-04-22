@@ -2,9 +2,7 @@
 
 ## Account Creation
 
-1. Press the sign in button on the top right hand side of the landing page, which will bring you to the sign in page
-
-![image](https://github.com/NUS-CRISP/CRISP/assets/64353076/3fa9d97e-aa1d-4868-91b3-d774878d0d7e)
+1. Press the sign in button on the top right hand side of the landing page, which will bring you to the sign in page.
 
 2. Press the create account link.
 
