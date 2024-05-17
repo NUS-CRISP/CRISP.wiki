@@ -52,3 +52,6 @@ Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/bl
 - **NEXTAUTH_TOKEN_HEADER**: String for token header, e.g. "next-auth.session-token" 
 - **GOOGLE_CLIENT_EMAIL**: Email of service account used to obtain Google Sheets Data
 - **GOOGLE_PRIVATE_KEY**: Steps [here](https://cloud.google.com/iam/docs/keys-create-delete)
+- **FRONTEND_URI**: URI of frontend (same as **NEXTAUTH_URL** in Frontend env file)
+- **CLIENT_ID**: Obtain from creating a OAuth 2.0 application on Atlassian Developer Console
+- **CLIENT_SECRET**: Same as **CLIENT_ID**
