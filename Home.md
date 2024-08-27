@@ -30,7 +30,7 @@ The CRISP repo is structured as follows:
 
 ## Environment Setup 
 
-Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/blob/main/backend/.env.example) and the [frontend](https://github.com/NUS-CRISP/CRISP/blob/main/multi-git-dashboard/.env.example). Create env file named ".env.development".
+Setup the env files for both the [frontend](https://github.com/NUS-CRISP/CRISP/blob/main/multi-git-dashboard/.env.example) and the [backend](https://github.com/NUS-CRISP/CRISP/blob/main/backend/.env.example) . Create env file named ".env.development".
 
 ### Frontend:
 
