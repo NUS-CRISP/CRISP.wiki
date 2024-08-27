@@ -34,28 +34,28 @@ Setup the env files for both the [frontend](https://github.com/NUS-CRISP/CRISP/b
 
 ### Frontend:
 
-- **GITHUB_APP_ID**=
-- **MONGODB_URI**=
-- **DB_NAME**=
-- **NEXTAUTH_SECRET**=Steps [here](https://next-auth.js.org/configuration/options)
-- **NEXTAUTH_URL**: 
-- **NODE_ENV**=
-- **NEXT_PUBLIC_DOMAIN**=
-- **NEXT_PUBLIC_BACKEND_PORT**=
-- **BACKEND_PORT**=
+- **GITHUB_APP_ID**: --**Steps** [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)--
+- **MONGODB_URI**: mongodb://localhost:27017/crisp
+- **DB_NAME**: crisp
+- **NEXTAUTH_SECRET**: --**Generated key from local terminal**```$ openssl rand -base64 32```--
+- **NEXTAUTH_URL**: http://localhost:3002
+- **NODE_ENV**: development
+- **NEXT_PUBLIC_DOMAIN**: localhost
+- **NEXT_PUBLIC_BACKEND_PORT**: 3002
+- **BACKEND_PORT**: 3003
 
 ### Backend:
 
-- **GITHUB_APP_ID**: Steps [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)
-- **GITHUB_APP_PRIVATE_KEY**: Same as **GITHUB_APP_ID**
-- **GITHUB_APP_INSTALLATION_ID**: Same as **GITHUB_APP_ID**
-- **MONGODB_URI**: URI of mongodb server
-- **PORT**: Port number
-- **RUN_JOB_NOW**: Boolean value to run git hub job
-- **NEXTAUTH_SECRET**: Steps [here](https://next-auth.js.org/configuration/options)
-- **NEXTAUTH_TOKEN_HEADER**: String for token header, e.g. "next-auth.session-token" 
-- **GOOGLE_CLIENT_EMAIL**: Email of service account used to obtain Google Sheets Data
-- **GOOGLE_PRIVATE_KEY**: Steps [here](https://cloud.google.com/iam/docs/keys-create-delete)
-- **FRONTEND_URI**: URI of frontend (same as **NEXTAUTH_URL** in Frontend env file)
-- **CLIENT_ID**: Obtain from creating a OAuth 2.0 application on Atlassian Developer Console
-- **CLIENT_SECRET**: Same as **CLIENT_ID**
+- **GITHUB_APP_ID**: --**Steps** [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)--
+- **GITHUB_APP_PRIVATE_KEY**: --**Individual CRISP Orgnization GitHub App Secret Key**--
+- **GITHUB_APP_INSTALLATION_ID**: --**Ask current developers for help**--
+- **MONGODB_URI**: mongodb://localhost:27017/crisp
+- **PORT**: 3003
+- **RUN_JOB_NOW**: true
+- **NEXTAUTH_SECRET**: --**Generated key from local terminal**```$ openssl rand -base64 32```--
+- **NEXTAUTH_TOKEN_HEADER**: next-auth.session-token
+- **GOOGLE_CLIENT_EMAIL**: crisp-web@rising-solstice-414305.iam.gserviceaccount.com
+- **GOOGLE_PRIVATE_KEY**: --**Ask current developers for help**--
+- **FRONTEND_URI**: http://localhost:3002
+- **CLIENT_ID**: --**Ask current developers for help**--
+- **CLIENT_SECRET**: --**Ask current developers for help**--
