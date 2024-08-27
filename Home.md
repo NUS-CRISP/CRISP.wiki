@@ -8,7 +8,7 @@ Before you begin, make sure you have the following installed:
 
 - **Git**: For version control
 - **Node.js**: JavaScript runtime (use Node 18 LTS or later)
-- **npm** or **Yarn**: Package manager to install dependencies
+- **npm** or **yarn**: Package manager to install dependencies
 - **MongoDB**: Our chosen database
 - **Docker**: Container to build and deploy app quickly
 
@@ -17,8 +17,8 @@ Familiarize yourself with the technologies we use:
 - **Git** and **GitHub**
 - **Node.js**
 - **TypeScript**
-- **MongoDB**
 - **Next.js (TypeScript)**
+- **MongoDB**
 - **Docker**
 
 ## Repo Structure
@@ -28,17 +28,21 @@ The CRISP repo is structured as follows:
 - **/multi-git-dashboard**: Contains the source code for the CRISP web application.
 - **/backend**: Contains the server-side code that provides APIs and interacts with databases.
 
-## Environment Setup
+## Environment Setup 
 
-Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/blob/main/multi-git-dashboard/.env.example) and the [frontend](https://github.com/NUS-CRISP/CRISP/blob/main/backend/.env.example).
+Setup the env files for both the [backend](https://github.com/NUS-CRISP/CRISP/blob/main/backend/.env.example) and the [frontend](https://github.com/NUS-CRISP/CRISP/blob/main/multi-git-dashboard/.env.example). Create env file named ".env.development".
 
 ### Frontend:
 
-- **GITHUB_APP_ID**: Steps [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)
-- **GITHUB_APP_PRIVATE_KEY**: Same as **GITHUB_APP_ID**
-- **MONGODB_URI**: URI of mongodb server
-- **NEXTAUTH_SECRET**: Steps [here](https://next-auth.js.org/configuration/options)
-- **NEXTAUTH_URL**: URL of frontend
+- **GITHUB_APP_ID**=
+- **MONGODB_URI**=
+- **DB_NAME**=
+- **NEXTAUTH_SECRET**=Steps [here](https://next-auth.js.org/configuration/options)
+- **NEXTAUTH_URL**: 
+- **NODE_ENV**=
+- **NEXT_PUBLIC_DOMAIN**=
+- **NEXT_PUBLIC_BACKEND_PORT**=
+- **BACKEND_PORT**=
 
 ### Backend:
 
