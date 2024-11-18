@@ -43,3 +43,43 @@
     // For backend
     npm start
     ```
+
+## Setup SoC Staging VM (Docker)
+
+1. `sudo -s`
+
+1. `docker-compose down`
+
+1. `git fetch`
+
+1. `git pull`
+
+1. `docker-compose up --build -d`
+
+
+## Setup SoC Production VM (Docker)
+
+1. `sudo -s`
+
+1. `sudo reboot`
+
+1. `docker-compose down`
+
+1. `sudo lsof -i :27017`
+
+1. `sudo lsof -i :80`
+
+1. `sudo kill -9 <pid>`
+
+1. `git fetch`
+
+1. `git pull`
+
+1. `docker-compose up --build -d`
+
+
+## Debug Logs on Docker
+
+1. `docker ps`
+
+1. `docker logs <id>`
