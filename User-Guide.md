@@ -91,3 +91,34 @@
 11. 'Team', 'Comments' must be column headers for team assessments, while 'Identifier', 'Name', 'Team', 'Comments' must be column headers for individual assessments.
 
 11. Press the "Evaluate" tab on the top to view the embedded google form.
+
+## Project Management
+
+### Jira
+
+1. "Authorize with Jira" redirects to Atlassian login page for authorization.
+
+1. After authorization, wait for the next day for Jira data to be fetched.
+
+1. Go to "Teams" page to assign project boards to each team.
+
+### Trofos
+
+1. "Authorize with Trofos" requires Course ID and API Key fields.
+
+1. On another browser window, login to Trofos and obtain these 2 fields.
+
+1. Input the 2 fields to authorize CRISP to fetch Trofos data.
+
+1. Wait for the next day for Trofos data to be fetched.
+
+1. Go to "Teams" page to assign project boards to each team.
+
+### GitHub Projects
+
+1. During course creation, select a GitHub Organization.
+
+1. Wait for the next day for GitHub Projects data from the GitHub Organization to be fetched.
+
+1. Go to "Teams" page to assign project boards to each team.
+
