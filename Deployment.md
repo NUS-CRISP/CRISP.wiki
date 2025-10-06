@@ -9,12 +9,12 @@
 
 3. Build and run application using docker.
     ```bash
-    docker-compose up --build -d
+    docker compose up --build -d
     ```
 
 4. Stop the application using docker.
     ```bash
-    docker-compose down
+    docker compose down
     ```
 
 ## Setup (Non Docker)
@@ -48,13 +48,13 @@
 
 1. `sudo -s`
 
-1. `docker-compose down`
+1. `docker compose down`
 
 1. `git fetch`
 
 1. `git pull`
 
-1. `docker-compose up --build -d`
+1. `docker compose up --build -d`
 
 
 ## Setup SoC Production VM (Docker)
@@ -63,7 +63,7 @@
 
 1. `sudo reboot`
 
-1. `docker-compose down`
+1. `docker compose down`
 
 1. `sudo lsof -i :27017`
 
@@ -75,7 +75,7 @@
 
 1. `git pull`
 
-1. `docker-compose up --build -d`
+1. `docker compose up --build -d`
 
 
 ## Debug Logs on Docker
