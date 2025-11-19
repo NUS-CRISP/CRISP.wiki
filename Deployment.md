@@ -71,6 +71,8 @@
 
 1. `sudo kill -9 <pid>`
 
+1. `cd CRISP`
+
 1. `git fetch`
 
 1. `git pull`
